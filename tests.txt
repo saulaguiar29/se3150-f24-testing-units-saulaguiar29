@@ -1,0 +1,70 @@
+heres the math tests
+
+base) saulaguiar@Sauls-MacBook-Pro f24-testing-units-saulaguiar29 % pytest -v
+======================== test session starts =========================
+platform darwin -- Python 3.13.5, pytest-8.3.4, pluggy-1.5.0 -- /opt/anaconda3/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/saulaguiar/school/quality/week2/f24-testing-units-saulaguiar29
+plugins: anyio-4.7.0
+collected 7 items                                                    
+
+test_circle.py::test_saul_math::test_get_Area PASSED           [ 14%]
+test_circle.py::test_saul_math::test_get_Circumference PASSED  [ 28%]
+test_circle.py::test_saul_math::test_get_if_Area PASSED        [ 42%]
+test_circle.py::test_saul_math::test_get_radius PASSED         [ 57%]
+test_circle.py::test_saul_math::test_radius_zero PASSED        [ 71%]
+test_circle.py::test_saul_math::test_set_radius_false PASSED   [ 85%]
+test_circle.py::test_saul_math::test_set_radius_true PASSED    [100%]
+
+========================= 7 passed in 0.01s ==========================
+(base) saulaguiar@Sauls-MacBook-Pro f24-testing-units-saulaguiar29 % l
+s
+
+
+
+
+
+This the the bank tests
+======================== test session starts =========================
+platform darwin -- Python 3.13.5, pytest-8.3.4, pluggy-1.5.0 -- /opt/anaconda3/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/saulaguiar/school/quality/week2/f24-testing-units-saulaguiar29
+plugins: anyio-4.7.0
+collected 34 items                                                   
+
+test_bank_account.py::TestBankAccount::test_balance_after_failed_withdraw PASSED [  2%]
+test_bank_account.py::TestBankAccount::test_balance_consistency_after_deposit_and_withdraw PASSED [  5%]
+test_bank_account.py::TestBankAccount::test_deposit_large PASSED [  8%]
+test_bank_account.py::TestBankAccount::test_deposit_negative PASSED [ 11%]
+test_bank_account.py::TestBankAccount::test_deposit_positive PASSED [ 14%]
+test_bank_account.py::TestBankAccount::test_deposit_zero PASSED [ 17%]
+test_bank_account.py::TestBankAccount::test_initial_balance_custom PASSED [ 20%]
+test_bank_account.py::TestBankAccount::test_initial_balance_default PASSED [ 23%]
+test_bank_account.py::TestBankAccount::test_large_balance_operations PASSED [ 26%]
+test_bank_account.py::TestBankAccount::test_multiple_accounts_independence PASSED [ 29%]
+test_bank_account.py::TestBankAccount::test_multiple_deposits PASSED [ 32%]
+test_bank_account.py::TestBankAccount::test_multiple_operations PASSED [ 35%]
+test_bank_account.py::TestBankAccount::test_multiple_withdrawals_until_empty PASSED [ 38%]
+test_bank_account.py::TestBankAccount::test_owner_name PASSED  [ 41%]
+test_bank_account.py::TestBankAccount::test_transfer_all_balance PASSED [ 44%]
+test_bank_account.py::TestBankAccount::test_transfer_back_and_forth PASSED [ 47%]
+test_bank_account.py::TestBankAccount::test_transfer_does_not_affect_other_accounts PASSED [ 50%]
+test_bank_account.py::TestBankAccount::test_transfer_insufficient_funds PASSED [ 52%]
+test_bank_account.py::TestBankAccount::test_transfer_negative_amount PASSED [ 55%]
+test_bank_account.py::TestBankAccount::test_transfer_non_account PASSED [ 58%]
+test_bank_account.py::TestBankAccount::test_transfer_valid PASSED [ 61%]
+test_bank_account.py::TestBankAccount::test_transfer_zero_amount PASSED [ 64%]
+test_bank_account.py::TestBankAccount::test_withdraw_all_balance PASSED [ 67%]
+test_bank_account.py::TestBankAccount::test_withdraw_negative PASSED [ 70%]
+test_bank_account.py::TestBankAccount::test_withdraw_too_much PASSED [ 73%]
+test_bank_account.py::TestBankAccount::test_withdraw_valid PASSED [ 76%]
+test_bank_account.py::TestBankAccount::test_withdraw_zero PASSED [ 79%]
+test_circle.py::test_saul_math::test_get_Area PASSED           [ 82%]
+test_circle.py::test_saul_math::test_get_Circumference PASSED  [ 85%]
+test_circle.py::test_saul_math::test_get_if_Area PASSED        [ 88%]
+test_circle.py::test_saul_math::test_get_radius PASSED         [ 91%]
+test_circle.py::test_saul_math::test_radius_zero PASSED        [ 94%]
+test_circle.py::test_saul_math::test_set_radius_false PASSED   [ 97%]
+test_circle.py::test_saul_math::test_set_radius_true PASSED    [100%]
+
+========================= 34 passed in 0.01s ========================
